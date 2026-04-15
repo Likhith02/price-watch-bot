@@ -12,7 +12,7 @@ Tech:
 - Telegram Bot API
 
 GitHub:
-https://github.com/Likhith02/plane-dash
+https://github.com/Likhith02/price-watch-bot
 
 Open to feedback and ideas for improvements.
 
